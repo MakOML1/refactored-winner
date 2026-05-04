@@ -82,4 +82,3 @@ Python · pandas · scikit-learn
 
 ---
 
-Built by Onalenna Makakane | Final-year BSc Applied Statistics | github.com/MakOML1
